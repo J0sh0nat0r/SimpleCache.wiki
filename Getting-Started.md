@@ -38,7 +38,7 @@ The same as standard syntax, but in this case we passed an array of key-value pa
 `$foo` Will now contain the value `bar` (provided you followed all previous steps)
 
 ### Array Syntax
-`$baz = $cache->get(['foo'])'<br>
+`$baz = $cache->get(['foo'])'`<br>
 `$baz` Is now an array of values, keyed in the same fashion as the cache.
 In this case `$baz['foo']` will contain `bar`
 
