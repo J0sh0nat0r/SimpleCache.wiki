@@ -1,6 +1,7 @@
 # Installation
 
 `composer require j0sh0nat0r/simple-cache`
+(make sure to include autoload.php!)
 
 
 # Initialization
