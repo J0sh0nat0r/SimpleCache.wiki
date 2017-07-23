@@ -19,7 +19,7 @@
 `$cache = new Cache(APC::class)`
 
 
-# Sotring, Retrieving and Removing Items
+# Storing, Retrieving and Removing Items
 
 ## Storing Items
 
